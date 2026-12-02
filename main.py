@@ -59,8 +59,8 @@ with st.sidebar:
     st.button('Reset all filters', on_click=D.reset_filters, width='stretch')
 
     st.divider()
-    st.caption('Synthetic dataset built for this study. Figures are illustrative of method, '
-               'not of any real supplier base.')
+    # st.caption('Synthetic dataset built for this study. Figures are illustrative of method, '
+    #            'not of any real supplier base.')
 
 # ----------------------------------------------------------------- navigation
 pages = [
