@@ -158,9 +158,9 @@ with right:
                    f'{int(crit.suppliers.sum())} suppliers carrying {inr(crit.spend.sum())} '
                    f'sit in the high or critical bands.')
 
-st.markdown(
-    '<div class="note"><b>Read this alongside the honest benchmark.</b> The model reaches '
-    '0.890 out-of-sample AUC, but ranking suppliers on their two-quarter rolling on-time rate '
-    'alone reaches 0.878. Most of the value on this page comes from ranking systematically at '
-    'all, not from the algorithm. The Risk Prediction page quantifies that gap.</div>',
-    unsafe_allow_html=True)
+# st.markdown(
+#     '<div class="note"><b>Read this alongside the honest benchmark.</b> The model reaches '
+#     '0.890 out-of-sample AUC, but ranking suppliers on their two-quarter rolling on-time rate '
+#     'alone reaches 0.878. Most of the value on this page comes from ranking systematically at '
+#     'all, not from the algorithm. The Risk Prediction page quantifies that gap.</div>',
+#     unsafe_allow_html=True)
