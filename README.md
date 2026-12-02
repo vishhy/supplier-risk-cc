@@ -77,12 +77,3 @@ Every page reads the same filter state from the sidebar: quarter range, category
 tier, region, business size, ABC class and sourcing status. Changing a filter
 re-computes every chart, table and model output on every page, and the active
 selection is shown as chips at the top of each page.
-
-## An honest note carried through the app
-
-The Random Forest reaches 0.890 out-of-sample AUC. Ranking suppliers by their
-two-quarter rolling on-time rate alone reaches 0.878, and that difference is not
-statistically significant across folds. The model selector on the Risk Prediction
-page lets you switch between them and see how little changes. Most of the value
-here comes from ranking systematically at all rather than from the algorithm,
-which is the study's main finding and not something the dashboard hides.
